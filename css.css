@@ -1,0 +1,673 @@
+
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Lato', sans-serif;
+  }
+
+  img.logo {
+    width: 12%;
+    margin-left: 148px;
+}
+
+
+div#navbarNav {
+  float: right;
+  display: flex;
+  flex-direction: row;
+  align-content: center;
+  justify-content: center;
+  align-items: center;
+  margin-left: 40%;
+  font-size: 22px;
+}
+
+  
+  .navbar-brand {
+    padding: 10px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #fff;
+  }
+
+  .navbar-nav {
+    margin-right: 10px;
+  }
+
+  .nav-link {
+    color: #fff;
+    margin: 0 10px;
+  }
+
+  @media (max-width: 768px) {
+    .navbar {
+      justify-content: space-between;
+    }
+  }
+
+  a:hover{
+
+    color:  #0056b3;
+  }
+
+  h5.SNE {
+    color: black;
+    font-size: 82px;
+}
+
+
+p.pra {
+    letter-spacing: 4px;
+    color: black;
+    font-size: 22px;
+}
+
+
+
+/* HERO SECTION */
+
+
+.hero-section {
+    background-image: url(HERO\ 1.webp);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    color: #FFFFFF;
+    padding: 0 30px;
+  }
+
+  .hero-content {
+    flex: 1;
+    margin-left: 118px;
+}
+
+  .hero-heading {
+    font-size: 66px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: black;
+}
+
+.hero-paragraph {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    color: black;
+}
+
+.hero-button {
+    display: inline-block;
+    padding: 12px 24px;
+    font-size: 18px;
+    transition: background-color 0.3s ease;
+    border: 2;
+    color: non;
+    background: transparent;
+}
+
+  .hero-button:hover {
+
+        background-color: #0056b3;
+    color: #000000;
+  }
+
+  @media (max-width: 768px) {
+    .hero-heading {
+      font-size: 36px;
+    }
+  }
+
+
+
+
+  /* ABOUT SECTION */
+
+  .about-section {
+    padding: 80px 30px;
+    display: flex;
+    align-items: center;
+    margin-top: 158px;
+}
+
+  .about-content {
+    flex: 1;
+    margin-right: 30px;
+  }
+
+  .about-heading {
+    font-size: 72px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+  .about-paragraph {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    margin-top: 67px;
+}
+
+
+.col-mb-6{
+
+
+  width: auto;
+  height: auto;
+
+
+
+
+}
+
+
+.about-button {
+    display: inline-block;
+    padding: 12px 24px;
+    font-size: 18px;
+    background-color: black;
+    color: #FFFFFF;
+    border: none;
+    transition: background-color 0.3s ease;
+    margin-top: 32px;
+}
+
+  .about-button:hover {
+    background-color: #0056b3;
+  }
+
+  .about-image {
+    max-width: 100%;
+    border-radius: 5px;
+    margin-top: 169px;
+}
+
+  @media (max-width: 768px) {
+    .about-section {
+      padding: 50px 15px;
+      flex-direction: column;
+    }
+    
+    .about-content {
+      margin-right: 0;
+    }
+  }
+
+
+
+
+  
+  /* BEST SELLER SECTION */
+
+  .best-seller-section {
+    padding: 80px 30px;
+    text-align: center;
+  }
+
+  .best-seller-heading {
+    font-size: 49px;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+
+  .best-seller-paragraph {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+  }
+
+  .best-seller-row {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+
+  .best-seller-item {
+    flex: 1;
+    max-width: calc(50% - 20px);
+    margin-bottom: 30px;
+  }
+
+  .best-seller-image {
+    width: 100%;
+    border-radius: 5px;
+  }
+
+  .best-seller-name {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 10px;
+  }
+
+  .best-seller-price {
+    font-size: 16px;
+    color: #666;
+  }
+
+  @media (max-width: 768px) {
+    .best-seller-section {
+      padding: 50px 15px;
+    }
+    
+    .best-seller-item {
+      max-width: 100%;
+    }
+  }
+
+  p.best-seller-paragraph {
+    font-size: 29px;
+    font-weight: lighter;
+    letter-spacing: 5px;
+}
+hr.hori {
+    
+    opacity: 3;
+}
+
+
+
+
+/* SHOE COLLAECTION */
+
+
+ .shoe-collection-section {
+      padding: 80px 30px;
+      display: flex;
+      align-items: center;
+    }
+
+    .shoe-collection-image {
+        flex: 1;
+        max-width: 35%;
+        margin-right: 30px;
+        border-radius: 5px;
+    }
+
+    .shoe-collection-content {
+      flex: 1;
+    }
+
+    .shoe-collection-heading {
+        font-size: 58px;
+        font-weight: bold;
+        margin-bottom: 20px;
+    }
+
+    .shoe-collection-paragraph {
+      font-size: 18px;
+      line-height: 1.6;
+      margin-bottom: 40px;
+    }
+
+    .shoe-collection-button {
+      display: inline-block;
+      padding: 12px 24px;
+      font-size: 18px;
+      background-color: #000000;
+      color: #FFFFFF;
+      border: none;
+      transition: background-color 0.3s ease;
+    }
+
+    .shoe-collection-button:hover {
+      background-color: #0056b3;
+    }
+
+    @media (max-width: 768px) {
+      .shoe-collection-section {
+        padding: 50px 15px;
+        flex-direction: column;
+      }
+      
+      .shoe-collection-image {
+        margin-right: 0;
+      }
+    }
+
+
+
+
+
+
+    /* OUR BLOG COLLAECTION */
+
+
+    .our-blog-section {
+        padding: 80px 30px;
+      }
+  
+      .our-blog-heading {
+        font-size: 49px;
+        font-weight: bold;
+        text-align: center;
+        margin-bottom: 40px;
+        margin-top: 115px;
+        line-height: 00;
+    }
+
+
+    p.bloggg-paragraph {
+      text-align: center;
+      font-size: 26px;
+      letter-spacing: 11px;
+  }
+  
+    .blog-item {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        margin-bottom: 40px;
+        margin-top: 69px;
+    }
+
+      .blog-image {
+        flex: 1;
+        max-width: 100%;
+        border-radius: 5px;
+        margin-right: 20px;
+      }
+  
+     .blog-content {
+    flex: 1;
+    margin-top: 23px;
+}
+  
+      .blog-name {
+        font-size: 24px;
+        font-weight: bold;
+        margin-bottom: 10px;
+      }
+  
+      .blog-heading {
+        font-size: 20px;
+        margin-bottom: 10px;
+      }
+  
+      .blog-paragraph {
+        font-size: 16px;
+        color: #666;
+      }
+  
+      @media (max-width: 768px) {
+        .our-blog-section {
+          padding: 50px 15px;
+        }
+  
+        .blog-item {
+          flex-direction: column;
+        }
+  
+        .blog-image {
+          margin-right: 0;
+          margin-bottom: 20px;
+        }
+      }
+
+
+      hr.hor {
+        opacity: 4;
+    }
+
+
+    
+    /* TRUSTED PARTNER COLLAECTION */
+
+    .trusted-partner-section {
+        padding: 80px 30px;
+      }
+  
+      .trusted-partner-heading {
+        font-size: 49px;
+        font-weight: bold;
+        text-align: center;
+        margin-bottom: 40px;
+        margin-top: 201px;
+        line-height: 0;
+    }
+  
+    p.trustas-paragraph {
+      text-align: center;
+      letter-spacing: 9px;
+      font-size: 28px;
+  }
+
+      .trusted-partner-row {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+      }
+  
+      .trusted-partner-image {
+        flex: 1;
+        max-width: 100%;
+        margin-bottom: 30px;
+      }
+  
+      @media (max-width: 768px) {
+        .trusted-partner-section {
+          padding: 50px 15px;
+        }
+      }
+
+      hr.horii {
+        opacity: 6;
+    }
+
+
+
+     /* HOT DEALS COLLAECTION */
+
+     .hot-deals-section {
+      padding: 50px;
+      text-align: center;
+    }
+
+    .hot-deals-heading {
+      font-size: 49px;
+      font-weight: bold;
+      margin-bottom: 20px;
+      margin-top: 155px;
+  }
+
+  .hot-deals-paragraph {
+    font-size: 24px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    letter-spacing: 6px;
+}
+
+    .hot-deals-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .hot-deals-item {
+      flex: 1;
+      max-width: calc(20% - 20px);
+      margin: 10px;
+      text-align: center;
+    }
+
+    .hot-deals-image {
+      width: 100%;
+      border-radius: 5px;
+    }
+
+    .hot-deals-name {
+      font-size: 18px;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    .hot-deals-price {
+      font-size: 16px;
+      color: #666;
+    }
+
+    .your-cart-heading {
+      font-size: 46px;
+      font-weight: bold;
+      margin-top: 30px;
+  }
+
+  .cart-summary {
+    font-size: 24px;
+    margin-top: 10px;
+}
+
+    .cart-item {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+
+    .cart-total {
+      font-size: 20px;
+      font-weight: bold;
+      margin-top: 20px;
+    }
+
+    @media (max-width: 768px) {
+      .hot-deals-section {
+        padding: 30px 15px;
+      }
+
+      .hot-deals-item {
+        max-width: calc(50% - 20px);
+      }
+    }
+
+    input.quantity-input {
+      width: 48px;
+  }
+
+  button.cart-btn.minus-btn {
+    background-color: black;
+    color: white;
+}
+
+button.cart-btn.add-btn {
+  background-color: black;
+  color: #fffefe;
+}
+
+
+hr.hoririri {
+  opacity: 3;
+}
+
+
+
+
+/* TESTIMONIALS */
+
+h2.TESTIMONIALS-se-heading {
+  text-align: center;
+  font-size: 49px;
+  margin-top: 219px;
+}
+
+
+hr.testi {
+  opacity: 3;
+}
+
+p.testi-paragraph {
+  text-align: center;
+  font-size: 25px;
+  letter-spacing: 6px;
+}
+
+
+.testimonials-section {
+  padding: 50px;
+  text-align: center;
+  display: flex;
+  margin-top: 66px;
+}
+
+.testimonial-item {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.testimonial-image {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.testimonial-name {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.testimonial-paragraph {
+  font-size: 16px;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .testimonials-section {
+    padding: 30px 15px;
+  }
+  
+  .testimonial-item {
+    max-width: calc(50% - 20px);
+  }
+}
+
+
+
+
+
+
+
+
+
+
+.footer {
+  background-color: white;
+  padding: 61px 0;
+  margin-top: 54px;
+}
+.footer-logo {
+  max-width: 337px;
+  display: block;
+}
+
+.footer-text {
+  font-size: 20px;
+  color: #030303;
+  margin-bottom: 10px;
+}
+.footer-icons {
+  font-size: 20px;
+  margin-right: 10px;
+}
+
+.footer-link {
+  color: #333;
+  text-decoration: none;
+  margin: 25px;
+  line-height: 2;
+  margin-left: 127px;
+}
+
+.footer-link:hover {
+  text-decoration: underline;
+}
+
+
+hr.qew {
+  opacity: 3;
+}
